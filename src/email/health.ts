@@ -1,1 +1,1 @@
-export const HEALTH = { service: 'email', sprint: 195, ok: true };
+export const HEALTH = { service: 'email', sprint: 196, ok: true };
